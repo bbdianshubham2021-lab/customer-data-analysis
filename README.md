@@ -48,3 +48,7 @@ The dataset contains 10 customer records with the following information:
 
 ## Project Objective
 To analyze customer purchasing patterns, identify revenue trends, and generate meaningful business insights through data analysis and visualization.
+
+## Power BI Dashboard
+
+![Customer Data Analysis Dashboard](Power_BI_Dashboard%20(2).png)
